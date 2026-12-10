@@ -50,7 +50,7 @@ dependencies:
       tag_pattern: v{{version}}
     version: ^1.1.0
 
-  very_good_analysis: ^11.0.0
+  very_good_analysis: ^11.1.0
 
 dev_dependencies:
   # The "dart_pre_commit" package helps keep code committed to the git history
